@@ -28,18 +28,35 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 1. Launch Autodesk Fusion 360 and start a new design. Configure the units to millimetres, and then save the file using the required name.
 2. **Component 1 — Base plate:** Select the Top Plane and click Create Sketch. Using the Line tool, sketch the outline of the plate with edges measuring 20, 30, 25, and 20 mm; slanted edges of 26.47, 26.47, and 20.62 mm; and a stepped cut-out measuring 14.2 and 27.8 mm. Verify that the overall size is 65.29 × 63.41 mm. Apply the dimensions using the Sketch Dimension tool, then use the Fillet tool to add the R3 corner.
+
+![Procedure 1](images/proc_1.png)
+
 3. In the same sketch, use the Center Diameter Circle tool to create the two Ø6 holes in the upper-left positions and the Ø4 holes at the other marked positions. Use Slot (Center to Center) to create the 15 mm slot. Position the holes and slot as shown in the drawing, then click Finish Sketch.
 4. Click Extrude and select the profile, leaving the holes and slot unselected. Enter 4 mm, choose New Component under Operation, then click OK.
 5. **Component 2 — Gear linkage:** Select the Top Plane and click Create Sketch. Draw the gear as an R15 circle with an R3 hole at its centre. Use the Line tool and Tangent constraints to draw the arm below it, ending in a bottom circle of R5 with an R3 hole. The overall size should be 71.97 mm long and 31.97 mm wide.
+
+![Procedure 2](images/proc_2.png)
+
 6. Draw the gear teeth around the circumference as shown in detail A (4:1). Sketch one tooth using dimensions of 1, 0.71, 1.54, 2.06, and 0.47 mm. Use Circular Pattern to repeat it around the centre point, then use Trim to remove unwanted portions. Click Finish Sketch.
 7. Click Extrude, enter 4 mm, choose New Component, then click OK. Create the second gear linkage using Ctrl+C and Ctrl+V, or Mirror, so the assembly has two gears that mesh with each other.
+
+![Procedure 3](images/proc_3.png)
+
 8. **Component 3:** Select the Top Plane and click Create Sketch. Draw two end circles with their centres 45 mm apart. Join them with two tangent lines, using the Line tool and Tangent constraint to form a neck 36.34 mm long. Add a Ø6 hole at the centre of each end circle. The overall length should be 55 mm. Click Finish Sketch.
 9. Click Extrude, enter 4 mm, choose New Component, then click OK. Create the second link by copying the component with Ctrl+C and Ctrl+V.
+
+![Procedure 4](images/proc_4.png)
+
 10. **Component 4:** Select the Top Plane and click Create Sketch. Use the Line tool to draw the finger profile with long edges of 113 and 74 mm; notch dimensions of 12, 30, and 4.59 mm; angles of 44.96° and 154.44°; and tip dimensions of 7 and 9.9 mm. Draw the bottom end with an R6 curve and two R3 holes 25 mm apart. The overall size should be 149.84 × 58.99 mm. Use Fillet to add the R3 corners, then click Finish Sketch.
 11. Click Extrude, enter 10 mm, choose New Component, then click OK. Create the second finger by copying the first or using a Mirror to make the opposite hand.
 12. **Assembly:** Open the Assemble menu and click Joint. Select the hole centres or faces to connect. Set the joint type to Revolute for the gear linkages on the base plate, the links on the gear arms, the fingers, and the fingers on the base plate. Use Rigid only for parts that should not move. Finally, use Motion Link or drag the arm to check that the two gears mesh properly.
+
+![Procedure 5](images/proc_5.png)
+
 13. Check that all parts move properly and do not overlap or interfere with one another.
 14. When everything looks correct, switch to the Drawing workspace and create an ISO standard drawing. Add the front, side, and isometric views, along with the dimensions and a parts list showing Item, Qty, Part Number, and Material: Steel. Check the views, then save the drawing.
+
+![Procedure 6](images/proc_6.png)
 
 ## INPUT: 
 
